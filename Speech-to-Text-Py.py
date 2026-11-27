@@ -1,9 +1,11 @@
-from gtts import gTTS
+from gtts import gTTS 
 import random
 import sys
 import glob
 import os
 import shutil
+
+sys.stderr = open(os.devnull, "w")
 
 num = random.randint(1, 999)
 
