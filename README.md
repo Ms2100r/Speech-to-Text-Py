@@ -12,6 +12,6 @@ Operation has not been verified on systems other than macOS.(On some Linux syste
 
 ## How to use
 ## 使い方
-HowToUse:Speech-to-Text-Py [Text]
+`HowToUse:Speech-to-Text-Py [Text]`
 
-使い方:Speech-to-Text-Py [文字列]
+`使い方:Speech-to-Text-Py [文字列]`
