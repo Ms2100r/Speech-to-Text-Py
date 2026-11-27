@@ -6,4 +6,5 @@ Python version of Speech-to-Text
 ## Platform
 ## プラットフォーム
 macOS以外では動作検証していません。
+
 Operation has not been verified on systems other than macOS.
