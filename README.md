@@ -1,5 +1,6 @@
 # Speech-to-Text-Py
 Python version of Speech-to-Text
+
 音声認識（Speech-to-Text）のPython版
 
 ## Platform
