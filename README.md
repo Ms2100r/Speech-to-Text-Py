@@ -1,7 +1,7 @@
 # Speech-to-Text-Py
-Python version of Speech-to-Text
+A Python-based version that makes speech-to-text (speech recognition) easy to use
 
-音声認識（Speech-to-Text）のPython版
+音声認識（Speech-to-Text）が簡単に使えるPython版
 
 ## Platform
 ## プラットフォーム
@@ -15,3 +15,8 @@ Operation has not been verified on systems other than macOS.(On some Linux syste
 `HowToUse:Speech-to-Text-Py [Text]`
 
 `使い方:Speech-to-Text-Py [文字列]`
+
+
+## reparation
+## 準備
+`pip install gTTS`
